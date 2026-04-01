@@ -1,0 +1,36 @@
+{
+  "total": 2,
+  "completed": 0,
+  "failed": 2,
+  "current": "Completed",
+  "status": "completed",
+  "logs": [
+    {
+      "row": 1,
+      "error": "(535, b'5.7.8 Username and Password not accepted. For more information, go to\\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b0bc7a17c5sm50350005ad.26 - gsmtp')",
+      "data": {
+        "S.No": "1",
+        "Paper ID": "26001",
+        "Author": "Gowind B M ",
+        "college": "K.L.N. COLLEGE OF ENGINEERING",
+        "Sector": "nffjhfjhf",
+        "Email id": "gowindbm48@gmail.com",
+        "Online/Offline": "online"
+      }
+    },
+    {
+      "row": 2,
+      "error": "(535, b'5.7.8 Username and Password not accepted. For more information, go to\\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-35c22b9c152sm2894909a91.8 - gsmtp')",
+      "data": {
+        "S.No": "2",
+        "Paper ID": "26002",
+        "Author": "Srivathsan",
+        "college": "K.L.N. COLLEGE OF ENGINEERING",
+        "Sector": "giiuhiuh",
+        "Email id": "srivathsangms@gmail.com",
+        "Online/Offline": "offline"
+      }
+    }
+  ],
+  "results": []
+}

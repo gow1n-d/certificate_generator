@@ -1,0 +1,28 @@
+{
+  "total": 3,
+  "completed": 3,
+  "failed": 0,
+  "current": "Completed",
+  "status": "completed",
+  "logs": [],
+  "results": [
+    {
+      "success": true,
+      "name": "Gowind B M",
+      "email": "gowindbm48@gmail.com",
+      "filename": "Gowind B M_Certificate.pdf"
+    },
+    {
+      "success": true,
+      "name": "Srivathsan G M S",
+      "email": "srivathsangms@gmail.com",
+      "filename": "Srivathsan G M S_Certificate.pdf"
+    },
+    {
+      "success": true,
+      "name": "om kuamr T P",
+      "email": "omkumar8547@gmail.com",
+      "filename": "om kuamr T P_Certificate.pdf"
+    }
+  ]
+}
